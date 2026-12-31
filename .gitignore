@@ -1,0 +1,4 @@
+out/
+testcfg/
+*.jar
+.DS_Store
