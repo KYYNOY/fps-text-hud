@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "fpstext",
+  "version": "2.2.0",
+  "name": "FPS Text HUD",
+  "description": "Shows your FPS as plain text. Drag it anywhere, change text, color, size and background, all in game.",
+  "authors": [
+    "KYYNOY"
+  ],
+  "license": "MIT",
+  "icon": "assets/fpstext/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "fpstext.FpsTextClient"
+    ],
+    "modmenu": [
+      "fpstext.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "fpstext.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

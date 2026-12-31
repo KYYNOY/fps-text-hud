@@ -1,0 +1,2 @@
+package org.joml;
+public class Matrix3x2f { float x,y,s=1; public Matrix3x2f translate(float a,float b){x+=a;y+=b;return this;} public Matrix3x2f scale(float a){s*=a;return this;} public String toString(){return x+","+y+" x"+s;} }

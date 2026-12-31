@@ -1,0 +1,2 @@
+package net.minecraft.client.gui.components;
+import net.minecraft.network.chat.Component; public abstract class AbstractSliderButton extends AbstractWidget { protected double value; public AbstractSliderButton(int x,int y,int w,int h,Component c,double v){value=v;} protected abstract void updateMessage(); protected abstract void applyValue(); public void sim(double v){value=v;applyValue();updateMessage();} }

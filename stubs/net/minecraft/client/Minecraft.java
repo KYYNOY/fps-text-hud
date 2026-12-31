@@ -1,0 +1,2 @@
+package net.minecraft.client;
+import net.minecraft.client.gui.*; public class Minecraft { public static Minecraft I=new Minecraft(); public static int FPS=10; public static class D{public boolean v;public boolean isOverlayVisible(){return v;}} public final D debugEntries=new D(); public final Font font=new Font(); public final Gui gui=new Gui(); public net.minecraft.client.player.LocalPlayer player; public static Minecraft getInstance(){return I;} public int getFps(){return FPS;} }

@@ -1,0 +1,2 @@
+package net.minecraft.client.gui;
+import net.minecraft.client.gui.screens.Screen; public class Gui { Screen s; public final Hud hud=new Hud(); public void setScreen(Screen x){if(s!=null)s.removed();s=x;if(x!=null)x.open(480,270);} public Screen screen(){return s;} }

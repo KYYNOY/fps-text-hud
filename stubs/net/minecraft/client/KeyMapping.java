@@ -1,0 +1,2 @@
+package net.minecraft.client;
+import net.minecraft.resources.Identifier; public class KeyMapping { public int clicks; public KeyMapping(String n,int k,Category c){} public boolean consumeClick(){return clicks-->0||(clicks=0)>0;} public record Category(Identifier id){ public static Category register(Identifier i){return new Category(i);} } }

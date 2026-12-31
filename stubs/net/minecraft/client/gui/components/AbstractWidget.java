@@ -1,0 +1,2 @@
+package net.minecraft.client.gui.components;
+import net.minecraft.network.chat.Component; public abstract class AbstractWidget implements Renderable, net.minecraft.client.gui.components.events.GuiEventListener, net.minecraft.client.gui.narration.NarratableEntry { public Component m; public void setMessage(Component c){m=c;} }

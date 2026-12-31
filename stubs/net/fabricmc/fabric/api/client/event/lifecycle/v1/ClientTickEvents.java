@@ -1,0 +1,2 @@
+package net.fabricmc.fabric.api.client.event.lifecycle.v1;
+import net.fabricmc.fabric.api.event.Event; public final class ClientTickEvents { public static EndTick last; public static final Event<EndTick> END_CLIENT_TICK=new Event<>(){public void register(EndTick t){last=t;}}; public interface EndTick { void onEndTick(net.minecraft.client.Minecraft c); } }

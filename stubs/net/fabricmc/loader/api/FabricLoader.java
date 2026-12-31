@@ -1,0 +1,2 @@
+package net.fabricmc.loader.api;
+public interface FabricLoader { static FabricLoader getInstance(){return new FabricLoader(){public java.nio.file.Path getConfigDir(){return java.nio.file.Path.of("testcfg");}};} java.nio.file.Path getConfigDir(); }

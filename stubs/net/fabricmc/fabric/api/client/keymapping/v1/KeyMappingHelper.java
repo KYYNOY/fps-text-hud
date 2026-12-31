@@ -1,0 +1,2 @@
+package net.fabricmc.fabric.api.client.keymapping.v1;
+import net.minecraft.client.KeyMapping; public final class KeyMappingHelper { public static java.util.List<KeyMapping> all=new java.util.ArrayList<>(); public static KeyMapping registerKeyMapping(KeyMapping k){all.add(k);return k;} }

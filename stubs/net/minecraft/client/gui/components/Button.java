@@ -1,0 +1,2 @@
+package net.minecraft.client.gui.components;
+import net.minecraft.network.chat.Component; public abstract class Button extends AbstractWidget { public OnPress p; public interface OnPress { void onPress(Button b); } public static Builder builder(Component c, OnPress p){return new Builder(c,p);} public static class Builder { Component c; OnPress p; Builder(Component c,OnPress p){this.c=c;this.p=p;} public Builder bounds(int a,int b,int w,int h){if(b<0||b+h>270)throw new Error("offscreen "+b);return this;} public Button build(){Button b=new Button(){};b.m=c;b.p=p;return b;} } }

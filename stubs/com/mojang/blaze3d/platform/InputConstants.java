@@ -1,0 +1,2 @@
+package com.mojang.blaze3d.platform;
+public final class InputConstants { public static final Key UNKNOWN=new Key(); public static class Key { public int getValue(){return -1;} } public static int KEY_K=1; public static int KEY_RSHIFT=2; }
